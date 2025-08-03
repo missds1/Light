@@ -1,0 +1,19 @@
+.lighter {
+    margin-right: auto;
+    margin-left: auto;
+    background-color: #000;
+    flex-wrap: wrap;
+    display: flex;
+    width: 300px;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+.light {
+    background-color: #525252;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
